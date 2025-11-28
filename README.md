@@ -1,4 +1,6 @@
 # SDET Automation Portfolio – Sontix Smart Scanner
+![CI](https://github.com/paulokofficial/sdet-automation-suite/actions/workflows/run-tests.yml/badge.svg)
+
 
 This repository is my personal **SDET / QA Automation portfolio project**, built around a real web application (Sontix Smart Scanner).  
 It demonstrates how I design, structure and organize a complete automation framework covering:
