@@ -1,0 +1,3 @@
+
+[INFO] Server response: 404
+[+] CSRF Test Passed – endpoint nieakceptuje POST bez tokenu.

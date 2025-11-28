@@ -1,0 +1,4 @@
+
+[INFO] Cookies wykryte na stronie:
+
+[+] Brak cookies – brak wektorów ataku session hijacking. BEZPIECZNE.

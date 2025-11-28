@@ -1,0 +1,21 @@
+[INFO] Checking redirect for: https://sontixmanager.com/index.html?next=http://evil.com
+Status: 200
+Location: None
+[INFO] Checking redirect for: https://sontixmanager.com/index.html?next=https://attacker.net/phishing
+Status: 200
+Location: None
+[INFO] Checking redirect for: https://sontixmanager.com/index.html?next=//evil.com
+Status: 200
+Location: None
+[INFO] Checking redirect for: https://sontixmanager.com/index.html?next=///evil.com
+Status: 200
+Location: None
+[INFO] Checking redirect for: https://sontixmanager.com/index.html?next=https:%5C%5Cevil.com
+Status: 200
+Location: None
+[INFO] Checking redirect for: https://sontixmanager.com/index.html?next=//////evil.com
+Status: 200
+Location: None
+[INFO] Checking redirect for: https://sontixmanager.com/index.html?next=javascript:alert(1)
+Status: 200
+Location: None

@@ -1,0 +1,1 @@
+{"name": "test_login_invalid_password[chromium]", "status": "passed", "parameters": [{"name": "browser_name", "value": "'chromium'"}], "start": 1764181516999, "stop": 1764181517311, "uuid": "5359f44b-9a3f-45a5-a97d-1f7ec62fe91d", "testCaseId": "e47626fac1b856764d5f282729a19589", "fullName": "tests.ui.test_login_and_basic_flow#test_login_invalid_password"}
